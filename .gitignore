@@ -1,0 +1,15 @@
+# Dependency directories
+/vendor/
+
+# Environment files
+.env
+
+# IDE specific files
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# System Files
+.DS_Store
+Thumbs.db
